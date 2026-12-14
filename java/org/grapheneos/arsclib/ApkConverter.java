@@ -341,7 +341,7 @@ public class ApkConverter {
     @CheckForNull
     private static Resources.XmlAttribute maybeTranslateTargetPackage(Resources.XmlAttribute attr) {
         String original = attr.getValue();
-        String translated = Constants.PACKAGE_NAME_MAP.get(original);
+        String translated = PackageNameMap.get().get(original);
         if (translated == null) {
             return null;
         }

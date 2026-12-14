@@ -28,6 +28,7 @@ public class Main {
         var gson = new Gson();
         String jsonStr = new String(System.in.readAllBytes());
         var cmd = gson.fromJson(jsonStr, ConversionCommand.class);
+        PackageNameMap.set(cmd.packageNameMap);
 
         var moduleList = new ArrayList<String>();
 

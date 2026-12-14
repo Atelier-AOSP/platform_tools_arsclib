@@ -98,7 +98,7 @@ public class Apk {
                 }
             }
             verify(targetPackage != null);
-            String translatedTargetPackage = Constants.PACKAGE_NAME_MAP.get(targetPackage);
+            String translatedTargetPackage = PackageNameMap.get().get(targetPackage);
             if (translatedTargetPackage != null) {
                 targetPackage = translatedTargetPackage;
             }
