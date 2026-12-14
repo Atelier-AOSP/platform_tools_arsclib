@@ -90,9 +90,8 @@ public record ResourceProcessor(String aapt2Path, Path rootPath, Apk frameworkAp
         cmd.addAll(Arrays.asList(
                 aapt2Path,
                 "convert",
-                "--for-adevtool",
                 "--output-format",
-                "proto-adevtool",
+                "proto",
                 apkPath.toString(),
                 "-v", // verbose logging
                 "-o",
